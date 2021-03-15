@@ -18,12 +18,14 @@
 * SpEL
 
 ## MVC
-* @Controller e @RestController
-* Tratamento de erros com @ControllerAdvice
+* `@Controller` e `@RestController`
+* Tratamento de erros com `@ControllerAdvice`
 * HATEOAS
 * Escopo dos beans
-    * `@Request`
-    * `@Session` (cuidado ao usar em aplicações REST)
+    * `@RequestScope`
+    * `@SessionScope` (cuidado ao usar em aplicações REST)
+    * `@ApplicationScope`
+    * [https://www.baeldung.com/spring-bean-scopes](https://www.baeldung.com/spring-bean-scopes)
 * i18n
 * OpenAPI/Swagger2
 * Upload e mapeamento para acesso via HTTP
@@ -32,15 +34,16 @@
 ## Data JPA
 * Formas de desenvolver lógica do repositório
     * Query methods
+    * Uso do `@Query` com JPQL
     * Specification ​+ Criteria API
-        * Geração dos metamodels
+        * Geração dos metamodels usando Hibernate JPA Modelgen
             * Fazer via console usando `mvn clean generate-sources`, senão ao abrir projeto no Eclipse gera erros
             * Não salvar arquivos gerados no repositório de código-fonte
     * Uso do JPA "puro"
     * Uso do JDBC
 
 * Outras dicas e pontos de atenção
-    * Uo da configuração open-in-view=false
+    * Uo da configuração `open-in-view=false`
     * Uso do `@Transactional` (importado de `org.springframework.transaction.annotation.Transactional` na camada `@Service`)
     * Uso do Hibernate Envers para auditoria
         * Criar schema a parte no Banco de dados
@@ -111,12 +114,13 @@
 
 ## Outros
 * Lombok
-* Containers
 * Testes unitários e integração
     * JUnit 5
     * Cuccumber
     * Selenium Webdriver
     * JMeter e teste de carga
+* Containers
+    * Docker
 * Webflux
 * Websockets
 * Spring Data REST
