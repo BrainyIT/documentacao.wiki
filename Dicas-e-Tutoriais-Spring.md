@@ -110,6 +110,7 @@
     * Outros (ex: SMS)
 
 ## Outros
+* Lombok
 * Containers
 * Testes unitários e integração
     * JUnit 5
