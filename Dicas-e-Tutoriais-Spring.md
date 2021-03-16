@@ -6,6 +6,7 @@
     * [https://www.infoq.com/br/articles/onion-architecture/](https://www.infoq.com/br/articles/onion-architecture/)
     * [https://www.javaguides.net/2020/07/three-tier-three-layer-architecture-in-spring-mvc-web-application.html](https://www.javaguides.net/2020/07/three-tier-three-layer-architecture-in-spring-mvc-web-application.html)
 * Anotações `@Component`, `@Controller`, `@Service`, `@Repository`
+    * Premissa de um `@Service` para quem desenvolve web: a funcionalidade é executada corretamente se for feita através de outra interface de operação, como por exemplo linha de comando?
 * Configurações
     * application.properties
     * Uso de profiles
@@ -14,6 +15,8 @@
 * Injeção de dependências
     * Processo de component scanning
     * Criar beans programaticamente via `@Bean`
+* Spring Boot/Spring Initialzr
+    * Cuidado ao configurar Beans que sobrescrevem o comportamento padrão
 * EventListeners
 * SpEL
 
