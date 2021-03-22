@@ -6,7 +6,7 @@
     * [https://www.infoq.com/br/articles/onion-architecture/](https://www.infoq.com/br/articles/onion-architecture/)
     * [https://www.javaguides.net/2020/07/three-tier-three-layer-architecture-in-spring-mvc-web-application.html](https://www.javaguides.net/2020/07/three-tier-three-layer-architecture-in-spring-mvc-web-application.html)
 * Anotações `@Component`, `@Controller`, `@Service`, `@Repository`
-    * Premissa de um `@Service` para quem desenvolve web: a funcionalidade é executada corretamente se for feita através de outra interface de operação, como por exemplo linha de comando?
+    * Premissa de um `@Service` para quem desenvolve web: a funcionalidade será executada corretamente se for feita através de outra interface de operação, como por exemplo linha de comando (considerar validações, mensagens de sucesso, erros, etc)?
 * Configurações
     * application.properties
     * Uso de profiles
@@ -23,7 +23,6 @@
 ## MVC
 * `@Controller` e `@RestController`
 * Tratamento de erros com `@ControllerAdvice`
-* HATEOAS
 * Escopo dos beans
     * `@RequestScope`
     * `@SessionScope` (cuidado ao usar em aplicações REST)
@@ -33,6 +32,7 @@
 * OpenAPI/Swagger2
 * Upload e mapeamento para acesso via HTTP
     * Integração com serviços externos (ex: AWS S3)
+* HATEOAS
 
 ## Data JPA
 * Formas de desenvolver lógica do repositório
@@ -47,7 +47,7 @@
 
 * Outras dicas e pontos de atenção
     * Uo da configuração `open-in-view=false`
-    * Uso do `@Transactional` (importado de `org.springframework.transaction.annotation.Transactional` na camada `@Service`)
+    * Uso do `@Transactional` (importado de `org.springframework.transaction.annotation.Transactional`) na camada `@Service`
     * Uso do Hibernate Envers para auditoria
         * Criar schema a parte no Banco de dados
     * Mapeamento das entidades com annotations do JPA
@@ -69,10 +69,11 @@
         * [https://medium.com/@ruxijitianu/database-version-control-liquibase-versus-flyway-9872d43ee5a4](https://medium.com/@ruxijitianu/database-version-control-liquibase-versus-flyway-9872d43ee5a4)
         
 ## Security
+* Hash de senhas (ex: bcrypt)
 * OAuth2
 * JWT
 
-## Receitas de bolo microservices
+## "Receitas de bolo" microservices
 * Autenticação/Autorização de acesso
     * Cadastro de novo usuário
     * Controle de tentativa máximas de erros
