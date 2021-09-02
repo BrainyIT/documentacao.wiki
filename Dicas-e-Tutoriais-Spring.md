@@ -9,6 +9,8 @@
     * Premissa de um `@Service` para quem desenvolve web: a funcionalidade será executada corretamente se for feita através de outra interface de operação, como por exemplo linha de comando (considerar validações, mensagens de sucesso, erros, etc)?
 * Configurações
     * application.properties
+        * Acesso a variáveis de ambiente
+        * SpEL com valor padrão no arquivo de propriedades
     * Uso de profiles
 
 ## Core
@@ -70,8 +72,10 @@
         
 ## Security
 * Hash de senhas (ex: bcrypt)
+* OpenID
 * OAuth2
 * JWT
+* Keycloak como servidor de autenticação/autorização https://www.keycloak.org/
 
 ## "Receitas de bolo" microservices
 * Autenticação/Autorização de acesso
@@ -105,7 +109,7 @@
             * Remoção de Filtro
             * Resultados facetados (Solr)
         * Ordenação
-        * Paginação
+        * Paginação/Quantidade de resultados
     * Formulários de inclusão/alteração
         * Validações de campos
             * Client-side
@@ -125,10 +129,12 @@
     * JMeter e teste de carga
 * Containers
     * Docker
+    * Kubernetes
 * Webflux
 * Websockets
 * Spring Data REST
 * Boas práticas
     * Configurações estáticas X configurações dinâmicas
         * Arquivo properties externo (fora do diretório de deploy) X configurações BD
+        * Em containers, prever uso de volumes para manter estes arquivos
     * Configuração externa de logs (SLF4J, logback)
